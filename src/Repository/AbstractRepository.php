@@ -30,7 +30,7 @@ abstract class AbstractRepository extends EntityRepository
 
 	/**
 	 * @param array<string,mixed> $criteria
-	 * @param array<string,string>|null $orderBy
+	 * @param array<string,'ASC'|'asc'|'DESC'|'desc'>|null $orderBy
 	 * @return TEntityClass
 	 * @throws EntityNotFoundException
 	 */
