@@ -15,3 +15,10 @@ parameters:
 		- src
 		- tests/Fixtures
 		- .docs
+
+	ignoreErrors:
+		-
+			message: '#deprecated class Doctrine\\ORM\\Tools\\Pagination\\Paginator#'
+			paths:
+				- src/Data/EntityPaginator.php
+				- src/Data/QueryPaginator.php

@@ -34,7 +34,7 @@ final class DataUtils
 		$return = [];
 		if ($key === null) {
 			foreach ($rows as $row) {
-				$return[] = ($value === null ? $row : $row[$value]);
+				$return[] = $row[$value];
 			}
 		} else {
 			foreach ($rows as $row) {
